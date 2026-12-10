@@ -1,0 +1,10 @@
+RINGKASAN HASIL OPTIMASI JADWAL KULIAH (GENETIC ALGORITHM)
+============================================================
+Dataset             : dataset_penjadwalan_25PAP
+Timeslot Valid      : 56 slot
+Status Jadwal       : JADWAL VALID
+Generasi Berhenti   : 10
+Waktu Eksekusi      : 0.0368 detik
+Skor Penalti (Cost) : 0
+Fitness Terbaik     : 1.000000
+Jumlah Pelanggaran  : 0

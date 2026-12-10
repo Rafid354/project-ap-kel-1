@@ -1,0 +1,2 @@
+status,kelas_total,kelas_terjadwal,mahasiswa_unik,jumlah_ruangan,jumlah_timeslot_valid,ukuran_populasi,generasi_dijalankan,kromosom_dievaluasi,pasangan_bentrok_ruangan_seluruh_evaluasi,pasangan_bentrok_mahasiswa_seluruh_evaluasi,kombinasi_ditolak_kapasitas,cost_terbaik,fitness_terbaik,jumlah_pelanggaran_validasi,batas_waktu_tercapai,waktu_pencarian_detik,baris_detail_disimpan,detail_dibatasi
+BERHASIL,25,25,976,30,56,80,10,800,3100,2903,35112,0,1.0,0,False,0.036755,40825,False

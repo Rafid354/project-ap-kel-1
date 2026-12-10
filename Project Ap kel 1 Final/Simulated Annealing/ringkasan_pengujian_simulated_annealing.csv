@@ -1,0 +1,2 @@
+status,kelas_total,kelas_terjadwal,mahasiswa_unik,jumlah_ruangan,jumlah_timeslot_valid,iterasi,kandidat_perubahan_diperiksa,perubahan_ditolak_metropolis,penolakan_metropolis_dengan_bentrok_ruangan,penolakan_metropolis_dengan_bentrok_mahasiswa,kombinasi_ditolak_kapasitas,cost_terbaik,suhu_akhir,jumlah_pelanggaran_validasi,batas_waktu_tercapai,waktu_pencarian_detik
+BERHASIL,25,25,976,30,56,14611,14549,2443,2253,1383,35112,0,115.115197,0,False,0.361527

@@ -1,0 +1,2 @@
+status,kelas_total,kelas_terjadwal,mahasiswa_unik,jumlah_ruangan,jumlah_timeslot_valid,node_pencarian,kandidat_diperiksa,ditolak_bentrok_ruangan,ditolak_bentrok_mahasiswa,kombinasi_ditolak_kapasitas,jumlah_pelanggaran_validasi,batas_waktu_tercapai,waktu_pencarian_detik
+BERHASIL,25,25,976,30,56,25,107632,16076,9568,35112,0,False,0.405576
